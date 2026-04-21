@@ -1,8 +1,7 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// https://vite.js.dev/config/
 export default defineConfig({
-  base: '/garden2/', // 必须精准包含这两边的斜杠
+  base: '/garden2/', // 注意：前后都有斜杠，名字必须是 garden2
   plugins: [react()],
 })
